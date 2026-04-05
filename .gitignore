@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# API keys - never upload this!
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# HuggingFace cache
+.cache/
+
+# VS Code settings
+.vscode/
